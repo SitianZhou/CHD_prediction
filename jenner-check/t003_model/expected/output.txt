@@ -1,0 +1,47 @@
+             Model Information              
+
+Data Set                   WORK.CHD_TRAN    
+Response Variable          TenYearCHD       
+Number of Response Levels  2                
+Model                      generalized logit
+Optimization Technique     Newton-Raphson   
+
+Number of Observations Read        15
+Number of Observations Used        15
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          23.736
+-2 Log L      9.736
+SC           28.692
+
+                           Analysis of Maximum Likelihood Estimates                            
+
+Parameter                             DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+----------  --------  --------  --------  --------  --------------  ---------------  ----------
+Intercept             1                1   -4.2263         24.5367           0.0297      0.8632
+sex         1         1                1    1.7026          2.4196           0.4951      0.4817
+age                   1                1    0.5791          0.3790           2.3341      0.1266
+sysBP_ln              1                1   -7.2878          8.8300           0.6812      0.4092
+cigsPerDay            1                1    0.2587          0.2079           1.5483      0.2134
+glucose_ln            1                1    1.7055          7.5128           0.0515      0.8204
+totChol               1                1   -0.0079          0.0355           0.0493      0.8242
+
+                 Odds Ratio Estimates                 
+
+                            95% Wald Confidence Limits
+Effect      Point Estimate                            
+----------  --------------  ------------  ------------
+sex                  5.488         0.048       629.510
+age                  1.784         0.849         3.751
+sysBP_ln            <0.001        <0.001      >999.999
+cigsPerDay           1.295         0.862         1.947
+glucose_ln           5.504        <0.001      >999.999
+totChol              0.992         0.925         1.064
+

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-21T08:01:41Z",
+  "_captured_run_id": "r_1627ed8099174343bf53c8021f8513a5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote chd_tran (15 rows, 15 columns).",
+    "NOTE: PROC LOGISTIC data=chd_tran",
+    "NOTE: PROC LOGISTIC ODS Graphics generated.",
+    "NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

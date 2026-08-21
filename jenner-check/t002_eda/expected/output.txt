@@ -1,0 +1,47 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: chd_clean
+Observations:  15
+Variables:     7
+
+Variables (in alphabetical order):
+
+  #  Variable       Type    Len  Format  Label
+---  -------------  ----  -----  ------  -----
+  1  age             Num      8          
+  2  cigsperday      Num      8          
+  3  currentsmoker   Num      8          
+  4  diabetes        Num      8          
+  5  education       Num      8          
+  6  sex             Num      8          
+  7  tenyearchd      Num      8          
+
+-------------------------------------------------------------------------------
+
+                                            Distribution of education levels
+
+                                                  Distribution of sex
+
+                                              Distribution of CHD response
+
+                                                       CHD vs Sex
+
+                                                     CHD vs Smoking
+
+                                                     CHD vs diabete
+
+                                                     CHD vs diabete
+
+                                                     CHD vs diabete
+
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for age
+
+tenyearchd            N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+0                    11        39.00        43.00        46.00        50.00        58.00        47.18         5.12
+1                     4        55.00        57.50        60.50        62.00        63.00        59.75         3.40
+------------------------------------------------------------------------------------------------------------

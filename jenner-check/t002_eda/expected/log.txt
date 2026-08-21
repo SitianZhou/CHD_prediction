@@ -1,0 +1,45 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA chd_clean
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote chd_clean (15 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=chd_clean
+
+NOTE: PROC CONTENTS completed: 15 observations, 7 variables
+NOTE: Option TITLE changed to Distribution of education levels.
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: Option TITLE changed to Distribution of sex.
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: Option TITLE changed to Distribution of CHD response.
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
+NOTE: Option TITLE changed to CHD vs Sex.
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot3.svg
+NOTE: Option TITLE changed to CHD vs Smoking.
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot4.svg
+NOTE: Option TITLE changed to CHD vs diabete.
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot5.svg
+NOTE: PROC SORT data=chd_clean
+
+NOTE: Read 15 rows from chd_clean.
+NOTE: Wrote chd_std (15 rows, 7 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC BOXPLOT data=chd_std
+
+NOTE: ODS plot written: boxplot.spec.json

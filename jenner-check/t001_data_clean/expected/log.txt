@@ -1,0 +1,88 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA chd
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote chd (20 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA chd
+
+
+NOTE: Read 20 rows from chd.
+NOTE: Wrote chd (20 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=chd
+
+NOTE: PROC CONTENTS: OUT=vars created with 16 variables
+NOTE: PROC CONTENTS: data=chd obs=20 vars=16 (NOPRINT)
+NOTE: DATA vars
+
+
+NOTE: Read 16 rows from vars.
+NOTE: Wrote vars (11 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable CHAR = bmi bpmeds currentsmoker diabetes education glucose male prevalenthyp prevalentstroke tenyearchd totchol
+NOTE: Macro variable NUM = bmi_n bpmeds_n currentsmoker_n diabetes_n education_n glucose_n male_n prevalenthyp_n prevalentstroke_n tenyearchd_n totchol_n
+NOTE: Macro variable RENAME = bmi_n=bmi bpmeds_n=bpmeds currentsmoker_n=currentsmoker diabetes_n=diabetes education_n=education glucose_n=glucose male_n=male prevalenthyp_n=prevalenthyp prevalentstroke_n=prevalentstroke tenyearchd_n=tenyearchd totchol_n=totchol
+NOTE: PROC SQL statement used.
+NOTE: DATA chd_clean
+
+
+NOTE: Read 20 rows from chd.
+NOTE: Wrote chd_clean (20 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA chd_clean
+
+
+NOTE: Read 20 rows from chd_clean.
+NOTE: Wrote chd_clean (17 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=chd_clean
+
+NOTE: PROC PRINT completed: 5 observations printed, 16 variables
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot3.svg
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot4.svg
+NOTE: PROC SGPLOT data=chd_clean
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot5.svg
+NOTE: DATA chd_tran
+
+
+NOTE: Read 17 rows from chd_clean.
+NOTE: Wrote chd_tran (17 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SGPLOT data=chd_tran
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot6.svg
