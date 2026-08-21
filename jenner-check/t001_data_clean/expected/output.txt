@@ -1,0 +1,74 @@
+                                                  The MEANS Procedure
+
+ Variable          N            Mean        Std Dev         Minimum         Maximum
+ ----------------------------------------------------------------------------------
+ age              20      50.3500000      7.3432748      39.0000000      63.0000000
+ cigsperday       20       9.9000000     12.1260919       0.0000000      30.0000000
+ sysbp            20     137.3750000     23.6219540     100.0000000     180.0000000
+ diabp            20      86.0000000     13.6921030      70.0000000     110.0000000
+ heartrate        20      77.1000000     10.5176543      60.0000000      95.0000000
+ ----------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                  Cumulative    Cumulative
+male    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+0              11     55.00           11        55.00
+1               8     40.00           19        95.00
+NA              1      5.00           20       100.00
+
+                                       Cumulative    Cumulative
+education    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+1                    8     40.00            8        40.00
+2                    6     30.00           14        70.00
+3                    4     20.00           18        90.00
+4                    2     10.00           20       100.00
+
+                                           Cumulative    Cumulative
+currentsmoker    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+0                       11     55.00           11        55.00
+1                        9     45.00           20       100.00
+
+                                    Cumulative    Cumulative
+bpmeds    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                18     90.00           18        90.00
+1                 1      5.00           19        95.00
+NA                1      5.00           20       100.00
+
+                                             Cumulative    Cumulative
+prevalentstroke    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+0                         19     95.00           19        95.00
+1                          1      5.00           20       100.00
+
+                                          Cumulative    Cumulative
+prevalenthyp    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0                      11     55.00           11        55.00
+1                       9     45.00           20       100.00
+
+                                      Cumulative    Cumulative
+diabetes    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                  19     95.00           19        95.00
+1                   1      5.00           20       100.00
+
+                                        Cumulative    Cumulative
+tenyearchd    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+0                    14     70.00           14        70.00
+1                     6     30.00           20       100.00
+
+  Obs  age  cigsperday  sysbp  diabp  heartrate  bmi  bpmeds  currentsmoker  diabetes  education  glucose  sex  prevalenthyp  prevalentstroke  tenyearchd  totchol
+    1   39           0    106     70         80   26       0              0         0          4       77    1             0                0           0       19
+    2   46           0    121     81         95   28       0              0         0          2       76    0             0                0           0       25
+    3   48          20  127.5     80         75   25       0              1         0          1       70    1             0                0           0       24
+    4   61          30    150     95         65   28       0              1         0          3       10    0             1                0           1       22
+    5   46          23    130     84         85   23       0              1         0          3       85    0             0                0           0       28
+
+... 12 more observations (showing 5 of 17)
+

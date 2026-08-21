@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_eda",
+  "source_file": "eda.sas",
+  "source_blob_sha": "5b0b7c651f08b672c8f9b6f71082007109f690b1",
+  "source_commit": "750b38a2d969660bfa80055cfef9e9747d0959a4",
+  "notes": "Exploratory analysis over the cleaned CHD dataset: PROC CONTENTS, five titled PROC SGPLOT VBAR calls (education/sex/CHD distributions, then CHD vs sex/smoking/diabetes with pctlevel=group), then PROC SORT by tenyearchd descending age feeding a PROC BOXPLOT of age by CHD status. Substitution: chd_clean (produced by data_clean.sas, not available standalone) is rebuilt with a small inline DATALINES sample of the same post-cleaning columns (sex, age, education, currentsmoker, cigsperday, diabetes, tenyearchd) so every plot statement runs unmodified against real values. All PROC statements and options are exactly as in the source file."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_clean",
+  "source_file": "data_clean.sas",
+  "source_blob_sha": "be43732e2779200ac22fce286e1f03eaa1453731",
+  "source_commit": "750b38a2d969660bfa80055cfef9e9747d0959a4",
+  "notes": "Full data-cleaning pipeline: reads the Framingham CHD CSV, previews with PROC MEANS/FREQ, blanks 'NA' strings via an array walk over _character_, uses PROC CONTENTS + PROC SQL macro-variable generation to flip character-typed numeric columns back to numeric (INPUT/array), drops incomplete rows with CMISS, renders 6 SGPLOT histograms, then log-transforms heartrate/sysbp/glucose. Substitution: the external CSV read via a hardcoded '~/heart_disease' path was replaced with an inline DATALINES block (20 rows) using the same Framingham column layout, including a few NA cells so the NA-handling logic still exercises real gaps. All PROC logic and step order are unchanged from source."
+}

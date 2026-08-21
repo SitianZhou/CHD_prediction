@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-21T07:59:38Z",
+  "_captured_run_id": "r_8df0a27859d0478b9f388f88afd1579f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC CONTENTS completed: 15 observations, 7 variables",
+    "NOTE: Option TITLE changed to CHD vs Sex.",
+    "NOTE: Option TITLE changed to CHD vs Smoking.",
+    "NOTE: Wrote chd_std (15 rows, 7 columns).",
+    "NOTE: ODS plot written: boxplot.spec.json"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

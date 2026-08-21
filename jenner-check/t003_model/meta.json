@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_model",
+  "source_file": "model.sas",
+  "source_blob_sha": "7ad2c686b3a591d45a3dc26e9fde65685ebad9e2",
+  "source_commit": "750b38a2d969660bfa80055cfef9e9747d0959a4",
+  "notes": "Model fitting stage: the source fits four PROC LOGISTIC models in sequence (clinical-findings subset, full predictors, full predictors with 2-way interactions, and a final reduced model), each with CLASS/param=glm and selection=stepwise. This bundle carries the source's 'final model' PROC LOGISTIC call unmodified -- same CLASS/MODEL statement, same link=glogit/selection=stepwise/slentry/slstay/lackfit/outroc/hierarchy/STORE options -- to keep the bundle focused on one representative fit rather than duplicating near-identical PROC LOGISTIC calls. Substitution: chd_tran (produced by data_clean.sas, not available standalone) is rebuilt with a small inline DATALINES sample carrying the same modeling columns (sex, currentSmoker, prevalentStroke, prevalentHyp, diabetes, BPMeds, age, sysBP_ln, diaBP, BMI, cigsPerDay, glucose_ln, heartRate_ln, totChol, TenYearCHD) so the model actually fits and returns odds ratios. With only 15 synthetic rows the fit logs a 'model did not converge' warning (small-sample/near-separation artifact of the sample size, not a script or engine issue) but still runs to completion and returns real estimates."
+}

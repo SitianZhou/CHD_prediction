@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-21T07:58:27Z",
+  "_captured_run_id": "r_7f8d094312ff42ca9e57841f9b04ec8a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote chd (20 rows, 16 columns).",
+    "NOTE: Macro variable RENAME = bmi_n=bmi bpmeds_n=bpmeds currentsmoker_n=currentsmoker diabetes_n=diabetes education_n=education glucose_n=glucose male_n=male prevalenthyp_n=prevalenthyp prevalentstroke_n=prevalentstroke tenyearchd_n=tenyearchd totchol_n=totchol",
+    "NOTE: Wrote chd_clean (17 rows, 16 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 16 variables",
+    "NOTE: Wrote chd_tran (17 rows, 19 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
